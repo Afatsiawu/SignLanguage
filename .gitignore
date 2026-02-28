@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+asl_env/
+env/
+venv/
+.env
+
+# Data and Models
+data/
+models/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Documentation/PDFs (as requested or based on observation)
+*.pdf
